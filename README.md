@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm HelioChrome 👋</h1>
+<h1 align="center">Hi, I'm HelioChrome </h1>
 
 <p align="center">
   Middle school student who loves coding, building websites, and making games.
@@ -14,7 +14,7 @@
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 **Languages**<br>
 ![C++](https://img.shields.io/badge/C++-%2300599C.svg?logo=c%2B%2B&logoColor=white)
@@ -51,7 +51,7 @@ I also like building with AI tools like Claude.
 
 ---
 
-## 🚀 Projects
+## Projects
 
 | Project | Description |
 | --- | --- |
@@ -71,7 +71,7 @@ I also like building with AI tools like Claude.
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=4330cfHelioChrome&show_icons=true&count_private=true&theme=dark&hide_border=true&border_radius=8" width="100%" style="max-width: 420px;" alt="GitHub stats" />
@@ -79,9 +79,9 @@ I also like building with AI tools like Claude.
 
 ---
 
-## 💬 About Me
+## About Me
 
-- 🎵 Big fan of BIGBANG and G-DRAGON 💛
-- 📐 Like math and computer science
-- 🌐 Use Vercel to make websites
-- 🤔 Can you guess where I live?
+- Big fan of BIGBANG and G-DRAGON
+- Like math and computer science
+- Use Vercel to make websites
+- Can you guess where I live?
