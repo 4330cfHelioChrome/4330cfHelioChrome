@@ -56,8 +56,17 @@ I also like building with AI tools like Claude.
 | Project | Description |
 | --- | --- |
 | [HelioChrome's Portfolio](https://github.com/4330cfHelioChrome/helio-portfolio) | Personal portfolio website ([live](https://heliochrome.vercel.app)) |
-| [Simple Game of Life](https://github.com/4330cfHelioChrome/vercel_gameoflife) | Conway's Game of Life, deployed on Vercel |
+| [Simple Game of Life](https://github.com/4330cfHelioChrome/simple-gameoflife) | Conway's Game of Life, deployed on Vercel |
 | [Matheriel](https://github.com/4330cfHelioChrome/matheriel) | Constructed language (conlang) project |
+| [Starblast Sector Index](https://github.com/4330cfHelioChrome/starblast-sector-index) | |
+| [Decibel Drift](https://github.com/4330cfHelioChrome/decibel-drift) | |
+| [Overclocked](https://github.com/4330cfHelioChrome/overclocked) | |
+| [Time Loop Shadow](https://github.com/4330cfHelioChrome/time-loop-shadow) | |
+| [Banner n Creed](https://github.com/4330cfHelioChrome/banner-n-creed) | |
+| [Switchback](https://github.com/4330cfHelioChrome/switchback) | ([legacy version](https://github.com/4330cfHelioChrome/switchback_legacy)) |
+| [API Use](https://github.com/4330cfHelioChrome/api-use) | |
+| [TypeScript Practice](https://github.com/4330cfHelioChrome/typescript_practice) | |
+| [JSX T1](https://github.com/4330cfHelioChrome/jsx-t1) | |
 
 > [!NOTE]
 > More projects: [heliochrome.vercel.app/projects.html](https://heliochrome.vercel.app/projects.html)
