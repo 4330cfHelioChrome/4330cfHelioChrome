@@ -63,8 +63,7 @@ I also like building with AI tools like Claude.
 | [Overclocked](https://github.com/4330cfHelioChrome/overclocked) | Web game: design AI robots, farm resources, and deduce the hidden rebellion rule ([live](https://overclocked-eta.vercel.app)) |
 | [Time Loop Shadow](https://github.com/4330cfHelioChrome/time-loop-shadow) | Web puzzle game: infiltrate a facility in a 30 second loop where your past runs become shadows ([live](https://time-loop-shadow.vercel.app)) |
 | [Banner n Creed](https://github.com/4330cfHelioChrome/banner-n-creed) | Spectator medieval nation simulation in the browser, WorldBox-style ([live](https://banner-n-creed.vercel.app)) |
-| [Switchback](https://github.com/4330cfHelioChrome/switchback) | Real-time multiplayer card game with React, Node.js and Socket.IO ([live](https://switchbackcard.vercel.app)) ([legacy version](https://github.com/4330cfHelioChrome/switchback_legacy)) |
-| [JSX T1](https://github.com/4330cfHelioChrome/jsx-t1) | JSX practice |
+| [Switchback](https://github.com/4330cfHelioChrome/switchback) | Real-time multiplayer card game with React, Node.js and Socket.IO ([live](https://switchbackcard.vercel.app)) |
 
 > [!NOTE]
 > More projects: [heliochrome.vercel.app/projects.html](https://heliochrome.vercel.app/projects.html)
