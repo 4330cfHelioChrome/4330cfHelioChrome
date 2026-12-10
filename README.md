@@ -58,15 +58,15 @@ I also like building with AI tools like Claude.
 | [HelioChrome's Portfolio](https://github.com/4330cfHelioChrome/helio-portfolio) | Personal portfolio website ([live](https://heliochrome.vercel.app)) |
 | [Simple Game of Life](https://github.com/4330cfHelioChrome/simple-gameoflife) | Conway's Game of Life, deployed on Vercel |
 | [Matheriel](https://github.com/4330cfHelioChrome/matheriel) | Constructed language (conlang) project |
-| [Starblast Sector Index](https://github.com/4330cfHelioChrome/starblast-sector-index) | |
-| [Decibel Drift](https://github.com/4330cfHelioChrome/decibel-drift) | |
-| [Overclocked](https://github.com/4330cfHelioChrome/overclocked) | |
-| [Time Loop Shadow](https://github.com/4330cfHelioChrome/time-loop-shadow) | |
-| [Banner n Creed](https://github.com/4330cfHelioChrome/banner-n-creed) | |
-| [Switchback](https://github.com/4330cfHelioChrome/switchback) | ([legacy version](https://github.com/4330cfHelioChrome/switchback_legacy)) |
-| [API Use](https://github.com/4330cfHelioChrome/api-use) | |
-| [TypeScript Practice](https://github.com/4330cfHelioChrome/typescript_practice) | |
-| [JSX T1](https://github.com/4330cfHelioChrome/jsx-t1) | |
+| [Starblast Sector Index](https://github.com/4330cfHelioChrome/starblast-sector-index) | Unofficial live index of Starblast.io sectors with player history and trends ([live](https://4330cfheliochrome.github.io/starblast-sector-index/)) |
+| [Decibel Drift](https://github.com/4330cfHelioChrome/decibel-drift) | JavaScript project |
+| [Overclocked](https://github.com/4330cfHelioChrome/overclocked) | Web game: design AI robots, farm resources, and deduce the hidden rebellion rule ([live](https://overclocked-eta.vercel.app)) |
+| [Time Loop Shadow](https://github.com/4330cfHelioChrome/time-loop-shadow) | Web puzzle game: infiltrate a facility in a 30 second loop where your past runs become shadows ([live](https://time-loop-shadow.vercel.app)) |
+| [Banner n Creed](https://github.com/4330cfHelioChrome/banner-n-creed) | Spectator medieval nation simulation in the browser, WorldBox-style ([live](https://banner-n-creed.vercel.app)) |
+| [Switchback](https://github.com/4330cfHelioChrome/switchback) | Real-time multiplayer card game with React, Node.js and Socket.IO ([live](https://switchbackcard.vercel.app)) ([legacy version](https://github.com/4330cfHelioChrome/switchback_legacy)) |
+| [API Use](https://github.com/4330cfHelioChrome/api-use) | Testing public APIs |
+| [TypeScript Practice](https://github.com/4330cfHelioChrome/typescript_practice) | TypeScript practice |
+| [JSX T1](https://github.com/4330cfHelioChrome/jsx-t1) | JSX practice |
 
 > [!NOTE]
 > More projects: [heliochrome.vercel.app/projects.html](https://heliochrome.vercel.app/projects.html)
