@@ -74,12 +74,13 @@ I also like building with AI tools like Claude.
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2F4330cfHelioChrome&query=%24.followers&label=Followers&style=for-the-badge&logo=github&logoColor=white&color=121011" alt="Followers" />
+  <img src="https://img.shields.io/github/followers/4330cfHelioChrome?style=for-the-badge&logo=github&logoColor=white&color=121011" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/4330cfHelioChrome?style=for-the-badge&logo=github&logoColor=white&color=121011" alt="Stars" />
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2F4330cfHelioChrome&query=%24.public_repos&label=Public%20repos&style=for-the-badge&logo=github&logoColor=white&color=121011" alt="Public repos" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=4330cfHelioChrome&show_icons=true&hide=contribs&hide_rank=true&theme=dark&hide_border=true&border_radius=8" width="100%" style="max-width: 420px;" alt="Stars, commits, PRs and issues" />
+  <img src="https://streak-stats.demolab.com/?user=4330cfHelioChrome&theme=dark&hide_border=true&border_radius=8" width="100%" style="max-width: 480px;" alt="GitHub streak" />
 </p>
 
 ---
