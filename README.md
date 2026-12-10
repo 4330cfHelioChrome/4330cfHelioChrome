@@ -55,15 +55,16 @@ I also like building with AI tools like Claude.
 
 | Project | Description |
 | --- | --- |
-| [HelioChrome's Portfolio](https://github.com/4330cfHelioChrome/helio-portfolio) | Personal portfolio website ([live](https://heliochrome.vercel.app)) |
-| [Simple Game of Life](https://github.com/4330cfHelioChrome/simple-gameoflife) | Conway's Game of Life, deployed on Vercel |
-| [Matheriel](https://github.com/4330cfHelioChrome/matheriel) | Constructed language (conlang) project |
+| [HelioChrome's Portfolio](https://github.com/4330cfHelioChrome/helio-portfolio) | Portfolio website with my profile, tech stack, projects and contacts ([live](https://heliochrome.vercel.app)) |
+| [Simple Game of Life](https://github.com/4330cfHelioChrome/simple-gameoflife) | Conway's Game of Life in the browser ([live](https://simple-gameoflife.vercel.app)) |
+| [Matheriel](https://github.com/4330cfHelioChrome/matheriel) | Constructed language written only with mathematical symbols ([live](https://matheriel.vercel.app)) |
 | [Starblast Sector Index](https://github.com/4330cfHelioChrome/starblast-sector-index) | Unofficial live index of Starblast.io sectors with player history and trends ([live](https://4330cfheliochrome.github.io/starblast-sector-index/)) |
-| [Decibel Drift](https://github.com/4330cfHelioChrome/decibel-drift) | JavaScript project |
+| [Decibel Drift](https://github.com/4330cfHelioChrome/decibel-drift) | Fly a spaceship with your voice: the louder you are, the more you drift |
 | [Overclocked](https://github.com/4330cfHelioChrome/overclocked) | Web game: design AI robots, farm resources, and deduce the hidden rebellion rule ([live](https://overclocked-eta.vercel.app)) |
 | [Time Loop Shadow](https://github.com/4330cfHelioChrome/time-loop-shadow) | Web puzzle game: infiltrate a facility in a 30 second loop where your past runs become shadows ([live](https://time-loop-shadow.vercel.app)) |
 | [Banner n Creed](https://github.com/4330cfHelioChrome/banner-n-creed) | Spectator medieval nation simulation in the browser, WorldBox-style ([live](https://banner-n-creed.vercel.app)) |
 | [Switchback](https://github.com/4330cfHelioChrome/switchback) | Real-time multiplayer card game with React, Node.js and Socket.IO ([live](https://switchbackcard.vercel.app)) |
+| [4330cfHelioChrome](https://github.com/4330cfHelioChrome/4330cfHelioChrome) | This profile README |
 
 > [!NOTE]
 > More projects: [heliochrome.vercel.app/projects.html](https://heliochrome.vercel.app/projects.html)
