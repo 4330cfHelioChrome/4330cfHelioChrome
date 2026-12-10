@@ -57,7 +57,7 @@ I also like building with AI tools like Claude.
 | --- | --- |
 | [HelioChrome's Portfolio](https://github.com/4330cfHelioChrome/helio-portfolio) | Personal portfolio website ([live](https://heliochrome.vercel.app)) |
 | [Simple Game of Life](https://github.com/4330cfHelioChrome/vercel_gameoflife) | Conway's Game of Life, deployed on Vercel |
-| [Matheriel](https://github.com/4330cfHelioChrome/matheriel) | Math project |
+| [Matheriel](https://github.com/4330cfHelioChrome/matheriel) | Constructed language (conlang) project |
 
 > [!NOTE]
 > More projects: [heliochrome.vercel.app/projects.html](https://heliochrome.vercel.app/projects.html)
