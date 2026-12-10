@@ -55,7 +55,7 @@ I also like building with AI tools like Claude.
 | Project | Description |
 | --- | --- |
 | [Simple Game of Life](https://github.com/4330cfHelioChrome/vercel_gameoflife) | Conway's Game of Life, deployed on Vercel |
-| [Matheriel](https://github.com/4330cfHelioChrome/matheriel) | Math project |
+| [Matheriel](https://github.com/4330cfHelioChrome/matheriel) | Constructed language (conlang) project |
 
 ---
 
