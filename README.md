@@ -57,6 +57,10 @@ I also like building with AI tools like Claude.
 | [Simple Game of Life](https://github.com/4330cfHelioChrome/simple-gameoflife) | Conway's Game of Life in the browser ([live](https://simple-gameoflife.vercel.app)) |
 | [Matheriel](https://github.com/4330cfHelioChrome/matheriel) | Constructed language written only with mathematical symbols ([live](https://matheriel.vercel.app)) |
 | [Starblast Sector Index](https://github.com/4330cfHelioChrome/starblast-sector-index) | Unofficial live index of Starblast.io sectors with player history and trends ([live](https://4330cfheliochrome.github.io/starblast-sector-index/)) |
+| [Starblast Ship Index](https://github.com/4330cfHelioChrome/starblast-ship-index) | Unofficial index of Starblast.io ships: browse, sort, filter and compare stats, upgrade trees and 3D models ([live](https://4330cfheliochrome.github.io/starblast-ship-index/)) |
+| [Starblast Ship Studio](https://github.com/4330cfHelioChrome/starblast-ship-studio) | Unofficial Starblast.io ship editor: edit ship code and watch the 3D model, color and cannon fire update live ([live](https://4330cfheliochrome.github.io/starblast-ship-studio/)) |
+| [Pulsar](https://github.com/4330cfHelioChrome/pulsar) | Monochrome rhythm arcade game in plain HTML, CSS and JavaScript with Drift, Runner and Orbit modes ([play](https://4330cfheliochrome.github.io/pulsar/)) |
+| [Fabric Worldgen Study](https://github.com/4330cfHelioChrome/fabric-worldgen-study) | Minecraft Fabric world generation study, including the example "Orogen" mod: a tectonic-style world type with mountain ranges, plateaus and canyons |
 | [Decibel Drift](https://github.com/4330cfHelioChrome/decibel-drift) | Fly a spaceship with your voice: the louder you are, the more you drift |
 | [Overclocked](https://github.com/4330cfHelioChrome/overclocked) | Web game: design AI robots, farm resources, and deduce the hidden rebellion rule ([live](https://overclocked-eta.vercel.app)) |
 | [Time Loop Shadow](https://github.com/4330cfHelioChrome/time-loop-shadow) | Web puzzle game: infiltrate a facility in a 30 second loop where your past runs become shadows ([live](https://time-loop-shadow.vercel.app)) |
