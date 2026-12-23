@@ -89,5 +89,5 @@ I also like building with AI tools like Claude.
 
 - Big fan of BIGBANG and G-DRAGON
 - Like math and computer science
-- Use Vercel to make websites
+- Use Github Pages to make websites
 - Can you guess where I live?
