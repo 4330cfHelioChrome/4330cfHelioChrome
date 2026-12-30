@@ -68,6 +68,7 @@ I also like building with AI tools like Claude.
 | [Switchback](https://github.com/4330cfHelioChrome/switchback) | Real-time multiplayer card game with React, Node.js and Socket.IO ([live](https://4330cfHelioChrome.github.io/switchback)) |
 | [Vista Gen](https://github.com/4330cfHelioChrome/vista-gen) | |
 | [Anime PFP Studio](https://4330cfheliochrome.github.io/anime-pfp-studio) | |
+| [Kinetype](https://4330cfheliochrome.github.io/kinetype) | |
 | [4330cfHelioChrome](https://github.com/4330cfHelioChrome/4330cfHelioChrome) | This profile README |
 
 ---
