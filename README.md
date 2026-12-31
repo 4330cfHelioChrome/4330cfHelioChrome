@@ -72,7 +72,7 @@ I also like building with AI tools like Claude.
 | [XrayRoute](https://github.com/4330cfHelioChrome/xray-route) | Client-side Fabric mod that shows ores through walls, warns about drops and lava, and plans a mining route (single player or where allowed) |
 | [Audio to Piano Score](https://github.com/4330cfHelioChrome/audio-to-piano-score) | Turns an audio file into a piano score, fully in the browser ([live](https://4330cfheliochrome.github.io/audio-to-piano-score/)) |
 | [Pixel Art Converter](https://github.com/4330cfHelioChrome/pixel-art-converter) | Turns any image into natural-looking pixel art, fully in the browser ([live](https://4330cfheliochrome.github.io/pixel-art-converter/)) |
-| [Emoji Mosaic Video](https://github.com/4330cfHelioChrome/emoji-mosaic-video) | Rebuilds an image, GIF, video or webcam feed out of emoji |
+| [Emoji Mosaic Video](https://github.com/4330cfHelioChrome/emoji-mosaic-video) | Rebuilds an image, GIF, video or webcam feed out of emoji ([live](https://4330cfHelioChrome.github.io/emoji-mosaic-video))|
 | [Selfish Gene Lab](https://github.com/4330cfHelioChrome/selfish-gene-lab) | Simulates the survival strategies of The Selfish Gene and runs your own, written in JavaScript ([live](https://4330cfheliochrome.github.io/selfish-gene-lab/)) |
 | [Kkutu Word Helper](https://github.com/4330cfHelioChrome/kkutu-helper) | Chrome extension that lists usable words for the Kkutu word game |
 | [Ghost Tracker](https://github.com/4330cfHelioChrome/ghost-tracker) | 3D browser manhunt prototype: track a suspect across a city through CCTV ([play](https://4330cfheliochrome.github.io/ghost-tracker/)) |
