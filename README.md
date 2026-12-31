@@ -68,7 +68,7 @@ I also like building with AI tools like Claude.
 | [Switchback](https://github.com/4330cfHelioChrome/switchback) | Real-time multiplayer card game with React, Node.js and Socket.IO ([live](https://4330cfHelioChrome.github.io/switchback)) |
 | [Vista Gen](https://github.com/4330cfHelioChrome/vista-gen) | Endless procedural landscapes in the browser with smooth, realistic terrain, plus real places on Earth ([live](https://4330cfheliochrome.github.io/vista-gen/)) |
 | [Anime PFP Studio](https://4330cfheliochrome.github.io/anime-pfp-studio) | Turns a front-facing photo into an anime-style profile picture, fully in the browser: no AI, no upload ([live](https://4330cfheliochrome.github.io/anime-pfp-studio/))|
-| [Kinetype](https://4330cfheliochrome.github.io/kinetype) | Typography and motion graphics editor that also cuts video, in web and desktop editions |
+| [Kinetype](https://4330cfheliochrome.github.io/kinetype) | Typography and motion graphics editor that also cuts video, in web and desktop editions ([live](https://4330cfheliochrome.github.io/kinetype/))|
 | [XrayRoute](https://github.com/4330cfHelioChrome/xray-route) | Client-side Fabric mod that shows ores through walls, warns about drops and lava, and plans a mining route (single player or where allowed) |
 | [Audio to Piano Score](https://github.com/4330cfHelioChrome/audio-to-piano-score) | Turns an audio file into a piano score, fully in the browser ([live](https://4330cfheliochrome.github.io/audio-to-piano-score/)) |
 | [Pixel Art Converter](https://github.com/4330cfHelioChrome/pixel-art-converter) | Turns any image into natural-looking pixel art, fully in the browser ([live](https://4330cfheliochrome.github.io/pixel-art-converter/)) |
