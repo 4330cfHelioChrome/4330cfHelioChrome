@@ -66,9 +66,9 @@ I also like building with AI tools like Claude.
 | [Time Loop Shadow](https://github.com/4330cfHelioChrome/time-loop-shadow) | Web puzzle game: infiltrate a facility in a 30 second loop where your past runs become shadows ([live](https://time-loop-shadow.vercel.app)) |
 | [Banner n Creed](https://github.com/4330cfHelioChrome/banner-n-creed) | Spectator medieval nation simulation in the browser, WorldBox-style ([live](https://4330cfheliochrome.github.io/banner-n-creed)) |
 | [Switchback](https://github.com/4330cfHelioChrome/switchback) | Real-time multiplayer card game with React, Node.js and Socket.IO ([live](https://4330cfHelioChrome.github.io/switchback)) |
-| [Vista Gen](https://github.com/4330cfHelioChrome/vista-gen) | |
-| [Anime PFP Studio](https://4330cfheliochrome.github.io/anime-pfp-studio) | |
-| [Kinetype](https://4330cfheliochrome.github.io/kinetype) | |
+| [Vista Gen](https://github.com/4330cfHelioChrome/vista-gen) | Endless procedural landscapes in the browser with smooth, realistic terrain, plus real places on Earth ([live](https://4330cfheliochrome.github.io/vista-gen/)) |
+| [Anime PFP Studio](https://4330cfheliochrome.github.io/anime-pfp-studio) | Turns a front-facing photo into an anime-style profile picture, fully in the browser: no AI, no upload |
+| [Kinetype](https://4330cfheliochrome.github.io/kinetype) | Typography and motion graphics editor that also cuts video, in web and desktop editions |
 | [4330cfHelioChrome](https://github.com/4330cfHelioChrome/4330cfHelioChrome) | This profile README |
 
 ---
